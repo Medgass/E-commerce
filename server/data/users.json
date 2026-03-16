@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "email": "admin@test.com",
+    "password": "admin123",
+    "name": "Administrateur",
+    "role": "admin",
+    "active": true,
+    "phone": "+216 00 000 000",
+    "address": "Tunis, Tunisie",
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "email": "client@test.com",
+    "password": "client123",
+    "name": "Client Test",
+    "role": "client",
+    "active": true,
+    "phone": "+216 33 333 333",
+    "address": "Nabeul, Tunisie",
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  }
+]

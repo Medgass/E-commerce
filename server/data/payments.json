@@ -1,0 +1,8 @@
+{
+  "methods": [
+    { "id": "pm-1", "name": "Carte bancaire", "enabled": true },
+    { "id": "pm-2", "name": "Paiement a la livraison", "enabled": true },
+    { "id": "pm-3", "name": "Virement bancaire", "enabled": false }
+  ],
+  "refundedOrderIds": []
+}
